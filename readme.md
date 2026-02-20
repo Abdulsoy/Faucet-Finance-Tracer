@@ -23,13 +23,24 @@ npm install
 npm start
 ```
 
-## Windows için derleme (.exe)
+## İndirme & Kurulum
+
+### Hazır Sürümler
+[**Releases**](../../releases) sayfasından en son sürümü indirebilirsiniz:
+- **Finance-Tracker-Setup.exe** – Kurulum yapan sürüm (Önerilir)
+- **Finance-Tracker-Portable.zip** – Kurulum gerektirmeyen taşınabilir sürüm
+
+### Kaynaktan Derleme
+
+Node.js (v18+) ile kendi sürümünüzü derleyebilirsiniz:
 
 ```bash
+cd finance-tracker
+npm install
 npm run build:win
 ```
 
-Çıktı `dist/` klasöründe oluşur.
+Derlenmiş dosyalar `dist/` klasöründe oluşur.
 
 ## Kullanım
 
